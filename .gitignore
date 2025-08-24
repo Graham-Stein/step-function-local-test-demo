@@ -287,3 +287,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local STepfunction Testing files
+asl-*.json
