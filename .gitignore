@@ -290,3 +290,4 @@ __marimo__/
 
 # Local STepfunction Testing files
 asl-*.json
+cdk.out
