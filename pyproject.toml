@@ -4,4 +4,22 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.8.18"
-dependencies = []
+dependencies = [
+    "aws-cdk-lib>=2.183.0",
+    "boto3>=1.37.38",
+    "constructs>=10.4.2",
+    "pydantic>=2.10.6",
+]
+
+[dependency-groups]
+dev = [
+    "black>=24.8.0",
+    "docker>=7.1.0",
+    "pytest>=8.3.5",
+    "pyyaml>=6.0.2",
+    "taskipy>=1.14.1",
+]
+
+[tool.taskipy.tasks]
+synth = "cdk synth --app 'python3 app.py dev'"
+test_stepfunction = {cmd = "uv run python -m pytest tests/test_stepfunction/test_stepfunction.py", help = "Run step function unit tests"}

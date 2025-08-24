@@ -1,0 +1,4 @@
+environment: dev
+stack_name: StepFunctinoDemoStack
+region: us-east-1
+account_id: '123456789012'
